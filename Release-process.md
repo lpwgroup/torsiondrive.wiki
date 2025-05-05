@@ -1,5 +1,5 @@
-###### TorsionDrive
 
+```
 conda install python-build twine keyring rfc3986 pytest-xdist git pytest numpy geometric packaging ndcctools matplotlib xtb -c conda-forge
 # install and test
 git clone https://github.com/lpwgroup/torsiondrive.git torsiondrive_12 && cd torsiondrive_12/
@@ -24,3 +24,4 @@ twine upload dist/* --repository torsiondrive
 # wait for PR at GH torsiondrive-feedstock
 #   -or- get sha256 from pypi website and make PR at feedstock
 #   -or- `curl -sL <website from recipe> | openssl sha256`
+```
